@@ -83,9 +83,9 @@ paths:
               description: Create National Insurance summary test data request
             examples:
               happy-path-1:
-                $ref: '#/components/examples/requestHappyPath1'
+                $ref: "#/components/examples/requestHappyPath1"
               happy-path-2:
-                $ref: '#/components/examples/requestHappyPath2'
+                $ref: "#/components/examples/requestHappyPath2"
         required: true
       responses:
         "201":
